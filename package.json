@@ -1,0 +1,17 @@
+{
+  "name": "blessed-international-school",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium responsive school website for Blessed International School, Ughelli, Delta State, Nigeria.",
+  "scripts": {
+    "start": "python -m http.server 4173",
+    "serve": "python -m http.server 4173"
+  },
+  "keywords": [
+    "school",
+    "react",
+    "tailwind",
+    "responsive",
+    "education"
+  ]
+}
